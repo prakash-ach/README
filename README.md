@@ -1,24 +1,33 @@
 # Hi, I'm Prakash 👋
 
-Backend Developer | Python | AI Automation | Cloud Engineering
+Backend Engineer | Python | AI Automation | Cloud Systems
 
-Currently Building:
-- Scalable backend APIs
-- Device automation tools
-- AI-powered pricing systems
-- Cloud-deployed applications
+I build scalable backend systems and intelligent automation tools.
 
-Tech Stack:
+---
+
+## 🚀 Currently Building
+- Scalable REST APIs (FastAPI)
+- Device automation & data processing tools
+- AI-powered pricing and analytics systems
+- Cloud-deployed production applications
+
+---
+
+## 🛠 Tech Stack
 - Python
 - FastAPI
 - PostgreSQL
 - AWS
 - Docker
-
-Location: Virginia, USA  
-Goal: $200K+ Backend & AI Engineer by 2028.
+- Git & GitHub
 
 ---
 
-## Current Focus
-Strengthening backend fundamentals and building production-level systems.
+## 🎯 2026–2028 Roadmap
+- Master backend engineering fundamentals
+- Deploy production-ready cloud systems
+- Build AI-integrated applications
+- Transition into a $200K+ Backend & AI Engineering role
+
+📍 Virginia, USA
